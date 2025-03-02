@@ -6,5 +6,5 @@ This is the official wiki for **Phana.github.io**. Here, you'll find documentati
 - [About me ](#)
 - [Phana Admin](#)
 <a href="https://phana.github.io/more-info" target="_blank">
-  <button>ស្វែងរកបន្ថែម</button>
+  <button><center>ស្វែងរកបន្ថែម</center></button>
 </a>
