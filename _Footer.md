@@ -9,4 +9,3 @@ This is the official wiki for **Phana.github.io**. Here, you'll find documentati
   <button><center>ស្វែងរកបន្ថែម</center></button>
 </a>
 - [Welcome to saint paul institure](#)
-- [phana ] (#)
